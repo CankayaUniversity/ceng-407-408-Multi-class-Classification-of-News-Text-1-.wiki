@@ -1,7 +1,7 @@
 # A Review of The Multilabel Classification and Its Algorithms
 
 ```
-Can Koral ADALI, Bihter Özuçak, Miray Padır, Kardelen Yıldırım
+Can Koral ADALI, Bihter ÖZUÇAK, Miray PADIR, Kardelen YILDIRIM
 
 Department of Computer Engineering, Cankaya University
 
