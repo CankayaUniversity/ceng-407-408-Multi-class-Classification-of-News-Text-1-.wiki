@@ -310,7 +310,7 @@ According to this study ,hyper-parameters for baseline methods are listed in Tab
 # 6. Conclusion
 In this project, we talked about how to classify text documentation. And researches shows that there are several ways to classify text documentation. These methods based on machine learning, semantic processing, word2vec. But recently deep learning methods getting more affected the works. In developing world, methods getting old too fast. All developer’s decreasing problems with a new method. As a result of this researches we will use lda2vec and word embedding algorithms. These are the best algorithms and minimize the risks for multi-label classification.
 
-#7. References
+# 7. References
 1. LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. nature, 521(7553), 436.
 2. J.R. Quinlan. Generating production rules from decision trees. In Proceedings of the lOth Int. Joint Conferences on Artificial Intelligence, pp. 304-307, Morgan Kaufmann, 1987 
 3. J. Furnkranz. Separate-and-conquer rule learning. Technical Report TR-96-25, Austrian Research Institute for Artificial Intelligence, Vienna, 1996. 
