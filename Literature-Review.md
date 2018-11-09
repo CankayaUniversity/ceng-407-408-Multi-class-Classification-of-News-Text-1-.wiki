@@ -16,23 +16,23 @@ By the development of technology, there are a lot of information on the internet
 
 Nowadays, there are a lot of informations on Internet and every information has their own classification which can be related with medical, marketing, news and many more. Every information has and needs some kind of classification and it needs to be classified for quick access and preventing the data loss. The classification has been widely studied and it has more than one way to classify an information with computer which can be generalizable by one main topic which is Machine-learning. 
 
-Based on literature, Machine-learning systems are used to identify objects in images, transcribe speech into text, match news items, posts or products with users’ interests, and select relevant results of search. Increasingly, these applications make use of a class of techniques called deep learning. [1] 
+Based on literature, “Machine-learning systems are used to identify objects in images, transcribe speech into text, match news items, posts or products with users’ interests, and select relevant results of search. Increasingly, these applications make use of a class of techniques called deep learning.” [1] 
 
 This study focuses on news text multilabel classification. News have different subjects and some news can have more than one subject that needs to be classified. So that every news text needs multilabel classification. For our study, we choose using Python language which is mainly used for deep learning. We decided to use Word Embedding with lda2vec which can be done with Python and build a web-interface with PHP which helps user to upload a news text and gets the results.
 
-# 2.What Is Classification, Multi-class And Multi-label Classification?
+# 2.What Is Classification, Multiclass And Multilabel Classification?
 
-The classification is one of the most important tasks in data mining. Given a collection of records in a data set, each record consists of a group of attributes and one of the attributes is the class. Classification involves building a model from classified objects, in order to classify previously unseen objects as accurately as possible. There are many classification approaches for extracting knowledge from data such as divide-and conquer [2] and separate-and-conquer [3]. [4] 
 
- The Multiclass classification is a central problem in machine learning, as applications that require a discrimination among several classes are ubiquitous. In machine learning, these include handwritten character recognition [5][6], part-of-speech tagging [7][8], speech recognition [9] and text categorization [10][11]. [12]
+The classification is a very important topic in data analysis. Every record in a dataset has group of attributes and one of them is class. Classification can be done by creating a model from objects that has been classified. The reason behind this is classifying the unknown objects as right as possible. “There are many classification approaches for extracting knowledge from data such as divide-and conquer [2] and separate-and-conquer [3].” [4]
 
-While binary classification is well understood, relatively little is known about multiclass classification. Indeed, the most common approach to multiclass classification, the one-versus-all (OvA) approach, makes direct use of standard binary classifiers to encode and train the output labels. The OvA scheme assumes that for each class there exists a single (simple) separator between that class and all the other classes. Another common approach, all-versus-all (AvA) [13], is a more expressive alternative which assumes the existence of a separator between any two classes. [12] 
+In machine learning, the multiclass classification is the main problem because application of classification requires a difference between classes and many classes are similar. As an example to this situation can be given as handwritten “character recognition” [5][6], “part-of-speech tagging” [7][8], “speech recognition” [9] and “text categorization” [10][11].
 
-OvA classifiers are usually implemented using a winner-take-all (WTA) strategy that associates a real-valued function with each class in order to determine class membership. Specifically, an example belongs to the class which assigns it the highest value (i.e., the “winner”) among all classes. While it is known that WTA is an expressive classifier [14], it has limited expressivity when trained using the OvA assumption since OvA assumes that each class can be easily separated from the rest. [12] 
+There are three common approaches for multiclass classification. Those are: OvA (One versus all), AvA (All versus all) and WTA (Winner take all). OvA, directly uses binary classifiers to encode and assumes that there is a separator between found class and another classes. AvA, assumes there is a separator between every two classes. “WTA is an expressive classifier [12], it has limited expressivity when trained using the OvA assumption since OvA assumes that each class can be easily separated from the rest.” [13]
 
-Multi-label classification is major research problem in machine learning domain. Multi-label classification is nothing but the variants of classification problem in which different target labels should be allocated to every instance. Multi-label classification is different from the multiclass classification. In general, multi-label classification is defined as problem of searching model which maps the input to binary vectors, rather than outputs in scalars. [15]
+Multilabel classification is another very important topic for data analysis which is the main problem under the machine learning branch. “Multi-label classification is nothing but the variants of classification problem in which different target labels should be allocated to every instance. Multi-label classification is different from the multiclass classification. In general, multi-label classification is defined as problem of searching model which maps the input to binary vectors, rather than outputs in scalars.” [14]
 
-Basically there are two different techniques for handling the multi-label classification problem such as techniques of problem transformation and techniques of algorithm adaptation. In problem transformation approaches, multi-label classification problem is transformed to binary classification problems set and this can be further processed through single class classifiers. In algorithm adaptation approaches, algorithms are adapted in order to perform the multi-label classification directly. [15]
+There are two methods for solving multilabel classification problem. Those are: problem transformation and algorithm adaptation. “In problem transformation approaches, multi-label classification problem is transformed to binary classification problems set and this can be further processed through single class classifiers. In algorithm adaptation approaches, algorithms are adapted in order to perform the multi-label classification directly.” [14]
+
 
 # 3.Algorithms of Multi-label Classification 
 
@@ -110,27 +110,27 @@ pyLDAvis.display(prepared)
 
 ### 3.1.6. Binary Relevance 
 
-Employing independent classifiers in a series of various decisions is the continuation to the single label problem. In the multi-label literature, this approach often called binary relevance for case of binary labels. Binary Relevance (BR) is a well-known and the most popular transformation method that learns q binary classifiers; one for each possible labels in L. As illustrated in Figure 1a, BR converts a multi-label classification problem into several different single-label binary classification problems according to the one vs. all strategy. Each binary classifier is responsible for predicting the association of a single label [20]. [21]
+“Employing independent classifiers in a series of various decisions is the continuation to the single label problem. In the multi-label literature, this approach often called binary relevance for case of binary labels. Binary Relevance (BR) is a well-known and the most popular transformation method that learns q binary classifiers; one for each possible labels in L. As illustrated in Figure 1a, BR converts a multi-label classification problem into several different single-label binary classification problems according to the one vs. all strategy. Each binary classifier is responsible for predicting the association of a single label [18].” [19]
 
 ### 3.1.7. Classifier Chains
 
-J. Read et al. [22] proposed Classifier Chains (CC) that contains q binary classifiers like BR, but includes previous predictions as feature attributes. Classifiers are connected along a chain where each classifier deals with the binary relevance problem associated with label L, see Figure 1 (b). The attribute space of each link in the chain is extended with the 0/1 label relevance of all previous classifiers; therefore building a classifier chain. This method improves prediction performance and can be applied with any type of base classifier. [21]
+“J. Read et al. [20] proposed Classifier Chains (CC) that contains q binary classifiers like BR, but includes previous predictions as feature attributes. Classifiers are connected along a chain where each classifier deals with the binary relevance problem associated with label L, see Figure 1 (b). The attribute space of each link in the chain is extended with the 0/1 label relevance of all previous classifiers; therefore building a classifier chain. This method improves prediction performance and can be applied with any type of base classifier.” [19]
 
 ### 3.1.8. Conditional Dependency Network
 
-Conditional Dependency Network (CDN) is a fully connected bidirectional graphical model, which ensures an intuitive representation for the dependencies between multiple label variables, and a well-integrated structure for efficient model training using binary classifiers and label predictions using Gibbs sampling inference [21].  CDN can effectively exploit the label dependency to improve multi-label classification performance. Moreover, it allows a very simple training procedure, while its representation naturally facilitates a simple Gibbs sampling inference on the test instances. It can also incorporate a wide range of simple classification algorithms, including both probabilistic classifiers and non-probabilistic classifiers. The graphical model of CDN was represented on Figure 1 (d). [21]
+“Conditional Dependency Network (CDN) is a fully connected bidirectional graphical model, which ensures an intuitive representation for the dependencies between multiple label variables, and a well-integrated structure for efficient model training using binary classifiers and label predictions using Gibbs sampling inference [19]. CDN can effectively exploit the label dependency to improve multi-label classification performance. Moreover, it allows a very simple training procedure, while its representation naturally facilitates a simple Gibbs sampling inference on the test instances. It can also incorporate a wide range of simple classification algorithms, including both probabilistic classifiers and non-probabilistic classifiers. The graphical model of CDN was represented on Figure 1 (d).” [19]
 
 ### 3.1.9. Label Combination or Label Powerset
 
-Label Combination (LC) is an alternative paradigm to BR (Binary Relevance) method, is also known as Label Power set [21]. LC uses all label sets as single labels, i.e. each label set becomes a single class label within a single label problem. Therefore, the set of single labels represents all different label subsets in the multilabel training data. As a graphical model for this approach was illustrated by Figure 1 (c). [21]
+“Label Combination (LC) is an alternative paradigm to BR (Binary Relevance) method, is also known as “Label Power set” [20]. LC uses all label sets as single labels, i.e. each label set becomes a single class label within a single label problem. Therefore, the set of single labels represents all different label subsets in the multilabel training data. As a graphical model for this approach was illustrated by Figure 1 (c).” [19]
 
 [[https://github.com/cka-14/Tables-Figures/blob/master/Screenshot_1.png|alt=Several multi-label methods depicted as directed/undirected graphical models]]
 
-**Figure 1:** Several multi-label methods depicted as directed/undirected graphical models [23,24]
+**Figure 1:** Several multi-label methods depicted as directed/undirected graphical models [21,22]
 
 [[https://github.com/cka-14/Tables-Figures/blob/master/Screenshot_2.png|alt=Comparison of several multi-label classification methods]]
 
-**Table 1:** Comparison of several multi-label classification methods [21]
+**Table 1:** Comparison of several multi-label classification methods [19]
 
 [[https://github.com/cka-14/Tables-Figures/blob/master/lda2vec_network_publish_text.gif|alt=Lda2vec Explanation]]
 
@@ -170,15 +170,15 @@ Long Short Term Memory- LSTM is a new type of RNN that can learn long-term depen
 
 #### 4.1.1.1. Pipeline
 
-Scikit-learn provides a pipeline utility to help automate machine learning workflows. Pipelines are very common in Machine Learning systems, since there is a lot of data to manipulate and many data transformations to apply. So user can utilize pipeline to train every classifier. [34]
+“Scikit-learn provides a pipeline utility to help automate machine learning workflows. Pipelines are very common in Machine Learning systems, since there is a lot of data to manipulate and many data transformations to apply. So user can utilize pipeline to train every classifier.” [25]
 
 #### 4.1.1.2. OneVsRest multi-label strategy
 
-The Multi-label algorithm accepts a binary mask over multiple labels. The result for each prediction will be an array of 0s and 1s marking which class labels apply to each row input sample. [34]
+“The Multi-label algorithm accepts a binary mask over multiple labels. The result for each prediction will be an array of 0s and 1s marking which class labels apply to each row input sample.” [25]
 
 #### 4.1.1.3. Naive Bayes
 
-OneVsRest strategy can be used for multi-label learning, where a classifier is used to predict multiple labels for instance. Naive Bayes supports multi-class, but we are in a multi-label scenario, therefore, we wrap Naive Bayes in the OneVsRestClassifier. [34]
+“OneVsRest strategy can be used for multi-label learning, where a classifier is used to predict multiple labels for instance. Naive Bayes supports multi-class, but we are in a multi-label scenario, therefore, we wrap Naive Bayes in the OneVsRestClassifier.” [25]
 
 ```
 # Define a pipeline combining a text feature extractor with multi lable classifier
@@ -196,7 +196,7 @@ for category in categories:
    print('Test accuracy is {}'.format(accuracy_score(test[category], prediction)))
 
 ```
-**Results Based on referenced database** [35]: 
+**Results Based on referenced database** [26]: 
 
 ```
 ... Processing toxic
@@ -228,7 +228,7 @@ for category in categories:
    prediction = SVC_pipeline.predict(X_test)
    print('Test accuracy is {}'.format(accuracy_score(test[category], prediction)))
 ```
-**Results Based on referenced database** [35]: 
+**Results Based on referenced database** [26]: 
 
 ```
 ... Processing toxic
@@ -260,7 +260,7 @@ for category in categories:
    prediction = LogReg_pipeline.predict(X_test)
    print('Test accuracy is {}'.format(accuracy_score(test[category], prediction)))
 ```
-**Results Based on referenced database** [35]: 
+**Results Based on referenced database** [26]: 
 
 ```
 ... Processing toxic
@@ -334,8 +334,8 @@ According to this study ,hyper-parameters for baseline methods are listed in Tab
 23. Auria, L., & Moro, R. A. (2008). Support vector machines (SVM) as a technique for solvency analysis.
 24. WILDML,”Artificial Intelligence, Deep Learning, and NLP,”[Online]. Available: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/[Accessed 06 November 2018]
 25. Towards Data Science,2018[Online].Available: https://towardsdatascience.com/multi-label-text-classification-with-scikit-learn-30714b7819c5 [Accessed 06 November 2018]
-25.Kaggle,2018,[Online].Available:https://www.kaggle.com/jhoward/nb-svm-strong-linear-baseline/data [Accessed 06 November 2018]
-26. Towards Data Science,2018[Online]. Available: https://towardsdatascience.com/learning-note-starspace-for-multi-label-text-classification-81de0e8fca53 [Accessed 06 November 2018].
-27. Mohammad, A. H., Alwada’n, T., & Al-Momani, O. (2018). Arabic text categorization using support vector machine, Naïve Bayes and neural network. GSTF Journal on Computing (JoC), 5(1).
+26. Kaggle,2018,[Online].Available:https://www.kaggle.com/jhoward/nb-svm-strong-linear-baseline/data [Accessed 06 November 2018]
+27. Towards Data Science,2018[Online]. Available: https://towardsdatascience.com/learning-note-starspace-for-multi-label-text-classification-81de0e8fca53 [Accessed 06 November 2018].
+28. Mohammad, A. H., Alwada’n, T., & Al-Momani, O. (2018). Arabic text categorization using support vector machine, Naïve Bayes and neural network. GSTF Journal on Computing (JoC), 5(1).
 29. van Meeuwen, F. W. (2013). Multi-label text classi? cation of news articles for ASDMedia (Master's thesis).
 30. Hu, J., Li, S., Hu, J., & Yang, G. (2018). A Hierarchical Feature Extraction Model for Multi-Label Mechanical Patent Classification. Sustainability, 10(1), 219.
