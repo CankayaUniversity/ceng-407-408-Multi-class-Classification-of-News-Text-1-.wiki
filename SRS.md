@@ -1,9 +1,9 @@
 Use case functions:
 
 * Manage repositories (repos)
-** Add a document repository (repo)
-** Delete a repo
-** Browse a repo
+1. Add a document repository (repo)
+2. Delete a repo
+3. Browse a repo
 * Manage models
 ** Train a model (using a repo)
 ** Browse models
