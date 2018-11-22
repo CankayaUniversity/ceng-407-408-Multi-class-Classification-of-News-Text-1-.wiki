@@ -145,3 +145,80 @@ The user interface will be on website. Which can be usable from different platfo
 There is no external hardware interface requirement.
 
 ### 3.1.3. Software Interfaces
+
+Software presented in this SRS does not need any other software interface than the operating system itself.
+
+### 3.1.4. Communications Interfaces
+
+There is no external communication interface requirement.
+
+## 3.2. Functional Requirements
+
+**Figure 1:** News classification use case
+
+### 3.2.1. Login System Use Case
+
+**Use Case:**
+
+-   Admin can login to the system with correct username and password.
+    
+-   If username or password is incorrect, admin can try to re-login to system.
+    
+-   If admin selects change password button, the system asks his/her email that is already attached to that admin account.
+    
+-   System should send an email to that mail address for reset/changing the password.
+    
+-   Admin can press logout button and logout from the system.
+
+**Diagram:**
+
+**Figure 2:** Login System Use Case
+
+**Brief Description:**
+
+As shown in Figure 2, there are 3 functions that can be usable only by admin. Admin can login to the system, change his/her password and logout from the system.
+
+### 3.2.2. Manage Repository Use Case
+
+### Use Case:
+
+-   Admin click the add repo button to he/she can upload new repository.
+    
+-   Admin click the delete repo button to he/she can remove old repository.
+    
+-   Admin click the browse repo button to system admin can see all repository in the system.
+    
+-   If adding repository enrolled before system does not add new repo.
+    
+-   If new repository doesn't exist in the system, the system will add the repository.
+
+**Diagram:**
+
+**Figure 3:** Manage Repository Use Case
+
+**Brief Description:**
+
+In Manage Repository Use Case diagram(Figure 3) shows the functions which can be used by admin. Admin can be add document repository, delete repository and browse repository.
+
+### 3.2.3. Manage Model Use Case
+
+### Use Cases:
+
+-   Admin clicks on the train model button, he/she can choose method for create model for classifying text.
+    
+-   In train model admin can also set parameters for model.
+    
+-   Admin click the browse model button to system, he/she can see compare old document. If the document is existing then give the result of label.
+    
+-   Admin click on the delete model button to he/she can delete model.
+
+**Diagram:**
+
+**Figure 4:** Manage Model Use Case
+
+**Brief Description:** In Manage Model Use Case diagram(Figure 4) shows the functions which can be used by admin. Admin can train new documents, compare old documents or delete models.
+
+### 3.2.4. Classify a Document Use Case
+
+**Use Cases:**
+
