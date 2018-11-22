@@ -154,6 +154,7 @@ There is no external communication interface requirement.
 
 ## 3.2. Functional Requirements
 
+[[https://github.com/cka-14/Tables-Figures/blob/master/generalusecase.png|alt=News classification use case]]
 **Figure 1:** News classification use case
 
 ### 3.2.1. Login System Use Case
@@ -171,7 +172,7 @@ There is no external communication interface requirement.
 -   Admin can press logout button and logout from the system.
 
 **Diagram:**
-
+[[https://github.com/cka-14/Tables-Figures/blob/master/Loginsystem.png|alt=Login System Use Case]]
 **Figure 2:** Login System Use Case
 
 **Brief Description:**
@@ -193,7 +194,7 @@ As shown in Figure 2, there are 3 functions that can be usable only by admin. Ad
 -   If new repository doesn't exist in the system, the system will add the repository.
 
 **Diagram:**
-
+[[https://github.com/cka-14/Tables-Figures/blob/master/manage2.png|alt=Manage Repository Use Case]]
 **Figure 3:** Manage Repository Use Case
 
 **Brief Description:**
@@ -213,7 +214,7 @@ In Manage Repository Use Case diagram(Figure 3) shows the functions which can be
 -   Admin click on the delete model button to he/she can delete model.
 
 **Diagram:**
-
+[[https://github.com/cka-14/Tables-Figures/blob/master/managemodel.png|alt=Manage Model Use Case]]
 **Figure 4:** Manage Model Use Case
 
 **Brief Description:** In Manage Model Use Case diagram(Figure 4) shows the functions which can be used by admin. Admin can train new documents, compare old documents or delete models.
@@ -231,7 +232,9 @@ In Manage Repository Use Case diagram(Figure 3) shows the functions which can be
     
 -   The system group together the added document.
 
-**Diagram:** Figure 5: Classify A Document Use Case
+**Diagram:** 
+[[https://github.com/cka-14/Tables-Figures/blob/master/Classify.png|alt=Classify A Document Use Case]]
+Figure 5: Classify A Document Use Case
 
 **Brief Description:** In Classify a Document Use Case diagram (Figure 5.) shows that the function can upload and choose a model. With this method, they will be able to upload documents and classify the texts they upload.  When the user clicks on this button, two option can be chosen.
 
