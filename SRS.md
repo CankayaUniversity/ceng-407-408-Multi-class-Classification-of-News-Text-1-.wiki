@@ -73,7 +73,7 @@ Department of Computer Engineering, Cankaya University
 
 # List of Figures
 
-**Figure 1** System Environments
+**Figure 1** News Classification Use Case
 
 **Figure 2** Login System Use Case
 
