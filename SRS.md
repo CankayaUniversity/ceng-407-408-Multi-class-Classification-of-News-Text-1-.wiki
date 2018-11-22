@@ -221,4 +221,60 @@ In Manage Repository Use Case diagram(Figure 3) shows the functions which can be
 ### 3.2.4. Classify a Document Use Case
 
 **Use Cases:**
+-   User/Admin click the Upload Text button and upload a document (.txt) from their computer.
+    
+-   User/Admin see the two options and select a model.
+    
+-   If the user/admin select work2vec model, texts group together using work2vec.
+    
+-   If the user/admin select lda2vec model, texts group together using lda2vec.
+    
+-   The system group together the added document.
+
+**Diagram:** Figure 5: Classify A Document Use Case
+
+**Brief Description:** In Classify a Document Use Case diagram (Figure 5.) shows that the function can upload and choose a model. With this method, they will be able to upload documents and classify the texts they upload.  When the user clicks on this button, two option can be chosen.
+
+## 3.3. Performance Requirement
+
+Application must run without any latency more than progress for reading the document and classify it with different labels.
+
+## 3.4. Software System Attributes
+
+### 3.4.1. Portability
+
+-   Multilabel classification should work on every browser that can run Javascript and PHP.
+    
+
+  
+
+### 3.4.2. Performance
+
+-   This will be changed due to process time of labeling the news text document.
+    
+
+  
+
+### 3.4.3. Usability
+
+-   Multilabel classification accept document formats of .txt and .json .
+    
+
+  
+
+### 3.4.4. Adaptability
+
+-   Every news text should be labeled by the respective labels that is already trained.
+    
+
+  
+
+### 3.4.5. Scalability
+
+-   User get information when results are came out.
+    
+
+## 3.5. Safety Requirement
+
+Multilabel classification does not have any interaction with any body movement or action. So, it does not require any safety requirement.
 
