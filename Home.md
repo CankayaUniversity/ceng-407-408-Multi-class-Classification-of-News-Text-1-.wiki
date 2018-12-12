@@ -4,5 +4,6 @@
 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/wiki/Literature-Review)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/wiki/Software-Requirements-Specification-(SRS))
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/wiki/Software-Design-Document)
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/16zuaSFqg5PUw-YytRH1apM9vvld-NOvNyqgZlWkotcQ/edit?usp=sharing)
 * [Website](https://cka-14.github.io/Multilabel-Website/)
