@@ -272,8 +272,6 @@ We are a group of senior students in computer engineering department who are int
 
 ### **2.3.  Work Load Table**
 
-## **3. USE CASE REALIZATIONS**
-
 [[https://github.com/cka-14/Tables-Figures/blob/master/sdd/workplan.png|alt=Gantt Chart]]
 
 **Figure 4: Gantt Chart of Work Plan**
