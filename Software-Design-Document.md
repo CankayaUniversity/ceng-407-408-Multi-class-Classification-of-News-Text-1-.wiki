@@ -231,4 +231,75 @@ We are a group of senior students in computer engineering department who are int
 
 #### **2.2.3. Model Management**
 **Summary:** This system can be used by admin. Admin can delete, train and choose method , browse model.
+**Actor:** Admin
+
+**Precondition: **Admin must be logged into the system. 
+
+**Basic Sequence:**
+1.Admin can delete model from the system by selecting the checkbox of the model row and apply the delete action.
+2.Admin can train the model by giving the method with parameters by clicking/selecting train model button from the model page. 
+3.Admin can browse existing model in the system by clicking/selecting model button from the menu.
+
+**Exception:** Database connection error can be occurred.
+
+**Post Conditions:** None
+
+**Priority:** Medium
+
+#### **2.2.4. Classify System**
+
+**Summary:** This system can be used by admin or member. Admin or member can upload a new text file in the system, choose a model and classify the text. 
+
+**Actor:** Admin, Member
+
+**Precondition:** User must be logged into the system. 
+
+**Basic Sequence:** 
+1.Member or Admin can upload a new news text file by dragging/selecting/clicking select file from Classify page.
+2.Member or Admin can choose a model by selecting the models from dropdown box.
+3.Member or Admin can click/select Classify Document button and see the labels that are related with the document, used model and percentage. 
+4.Member or Admin can return the Classify Page by selecting/clicking the classify a new document.
+
+
+**Exception:** Database connection error can be occurred.
+
+**Post Conditions:** None
+
+**Priority:** High
+
+
+
+
+### **2.3.  Work Load Table**
+
+## **3. USE CASE REALIZATIONS**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/workplan.png|alt=Gantt Chart]]
+
+**Figure 4: Gantt Chart of Work Plan**
+
+## **3. USE CASE REALIZATIONS**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/block.png|alt=Use Case Relation]]
+
+
+**Figure 5: Use Case Relation**
+
+### **3.1. Description of the Figure 5**
+
+In figure 5, all designed system is displayed in block diagram. Diagram includes two main component and their sub-systems.
+
+### **3.1.1. GUI Design**
+
+GUI design is responsible for interaction between the admin and the member. There are two sub-system in this design which is Website GUI. This sub-system are divided into other sub-system. This sub-system consist of Login, Registration, Classify, Repo Management, Model Management. GUI design includes ease of use and simplicity.
+
+### **3.1.2. Database Design**
+
+Database design is responsible for managing data which read and write from the system. There are three type of Database in the system which are Entities, Relations and Tables. In the database, users information, label names, documents, models, methods and repository information will be kept.
+
+## **4. Web Interface Design**
+
+### **4.1. Overview of Web Interface**
+
+#### **4.1.1 Login**
 
