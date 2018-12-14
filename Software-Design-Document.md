@@ -303,3 +303,88 @@ Database design is responsible for managing data which read and write from the s
 
 #### **4.1.1 Login**
 
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/Login.png|alt=Login Page]]
+
+**Figure 6: Login page of the Website**
+
+In our project, all users have to login to system by entering email and password by clicking login button. There is not specific design for admin to login, all users can login by using same page. If users do not have registration, the system redirect to Sign Up page by clicking ‘Sign Up’ text.
+
+#### **4.1.2 Sign Up Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/Sign%20up.png|alt=Sign Up Page]]
+
+**Figure 7: Sign Up page of the Website**
+
+In our project, all users need to register to log in. Then their memberships are approved by admin and they can ‘Login Page’ log into the system.
+
+#### **4.1.3 Manage Profile Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/membermang.png|alt=Manage  Profile Page]]
+
+**Figure 8: Member Manage Profile page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/adminmang.png|alt=Admin Manage Profile Page]]
+
+**Figure 9: Admin Manage Profile page**
+
+In our project, all users can edit their profile. They can change their passwords.
+
+#### **4.1.4. Classify Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/adminclassify.png|alt=Admin Classify Page]]
+
+**Figure 10: Admin Classify page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/memberclassify.png|alt=Member Classify Page]]
+
+**Figure 11: Member Classify page**
+
+Our project have two type user and interfaces but all type of users (members and admins) can use same classification page as login page.First of all users can click or drag text files to select file area for uploading news texts. After user must select a model from drop down box for to start the classification process. If no model selection is made or no text document is selected and Classify Document button is clicked, a warning message is displayed. If classification process done successfully, the user will be redirected to Result page.
+
+#### **4.1.5. Classify Result Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/memberclassifyresult.png|alt=Member Classify Result Page]]
+
+**Figure 12: Member Classify Result page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/adminclassifyresult.png|alt=Admin Classify Result Page]]
+
+**Figure 13: Admin Classify Result Page interface**
+
+In our project, result page of classification shown with classified text, text’s labels, their percentage and used model. If user want to classify another document, they can click Classify Another Document button.
+
+#### **4.1.6. My Document Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/memberdoc.png|alt=Member Document Page]]
+
+**Figure 14: Member my document page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/admindoc.png|alt=Admin Document Page]]
+
+**Figure 15: Admin my document page**
+
+In our project, all users can access their previous classified documents. This page list that previous text’s names and text’s IDs. This page is not editable.
+
+#### **4.1.7. Edit Member Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/editmember.png|alt=Edit Member Page]]
+**Figure 16: Edit Member Page**
+
+In our project, only admin can edit members. In this page, admin accepts request and activated members for login.
+
+#### **4.1.8. Repo Management Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/repoman.png|alt=Repo Management Page]]
+
+**Figure 17: Repo Management Page**
+
+In our project , only admin can access repo management page. This page lists existing repos with repo id, repo name and document count. In this page, admin can add new repo. Also admin can select repos and delete them.
+
+#### **4.1.9 Model Management Page**
+
+[[https://github.com/cka-14/Tables-Figures/blob/master/sdd/modelman.png|alt=Model Management Page]]
+
+**Figure 18: Model Management Page**
+
+In our project, only admin can access some special pages. One of those is Model Management page. In this page, Admin can train models using methods, can delete existing models and can see all of models list with their parameters and method names.
+
