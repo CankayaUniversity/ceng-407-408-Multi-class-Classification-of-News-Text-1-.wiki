@@ -25,55 +25,55 @@ Department of Computer Engineering, Cankaya University
 
 [2. ARCHITECTURAL DESIGN](#2-architectural-design)
     
-[2.1.  Design Approach (Scrum)]()
+[2.1.  Design Approach (Scrum)](#21-design-approach-scrum)
 
-[2.1.1. Class Diagram]()
+[2.1.1. Class Diagram](#211-class-diagram)
 	
-[2.1.2. Database Diagram]()
+[2.1.2. Database Diagram](#212-database-diagram)
 		
-[2.1.3. Activity Diagram]()	
+[2.1.3. Activity Diagram](#213-activity-diagram)	
 
-[2.2. Architecture Design of The Project]()
+[2.2. Architecture Design of The Project](#22--architecture-design-of-the-project)
 
-[2.2.1. User Management]()
+[2.2.1. User Management](#221-user-management)
 
-[2.2.2. Repo Management]()
+[2.2.2. Repo Management](#222-repo-management)
 
-[2.2.3. Model Management]()
+[2.2.3. Model Management](#223-model-management)
 
-[2.2.4. Classify System]()
+[2.2.4. Classify System](#224-classify-system)
 
-[2.3. Work Load Table]()
+[2.3. Work Load Table](#23--work-load-table)
 
-[3.  USE CASE REALIZATIONS]()
+[3.  USE CASE REALIZATIONS](#3-use-case-realizations)
     
-[3.1. Description of the Figure 5]()
+[3.1. Description of the Figure 5](#31-description-of-the-figure-5)
 
-[3.1.1. GUI Design]()
+[3.1.1. GUI Design](#311-gui-design)
 
-[3.1.2. Database Design]()
+[3.1.2. Database Design](#312-database-design)
 
-[4. WEB INTERFACE DESIGN]()
+[4. WEB INTERFACE DESIGN](#4-web-interface-design)
 
-[4.1. Overview of Web Interface]()
+[4.1. Overview of Web Interface](#41-overview-of-web-interface)
 
-[4.1.1. Login]()
+[4.1.1. Login](#411-login)
 
-[4.1.2. Sign Up Page]()
+[4.1.2. Sign Up Page](#412-sign-up-page)
 
-[4.1.3.  Manage Profile Page]()
+[4.1.3.  Manage Profile Page](#413-manage-profile-page)
 
-[4.1.4. Classify Page]()
+[4.1.4. Classify Page](#414-classify-page)
 
-[4.1.5. Classify Result Page]()
+[4.1.5. Classify Result Page](#415-classify-result-page)
 
-[4.1.6. My Document Page]()
+[4.1.6. My Document Page](#416-my-document-page)
 
-[4.1.7. Edit Member Page]()
+[4.1.7. Edit Member Page](#417-edit-member-page)
 
-[4.1.8. Repo Management Page]()
+[4.1.8. Repo Management Page](#418-repo-management-page)
 
-[4.1.9.  Model Management Page]()
+[4.1.9.  Model Management Page](#419-model-management-page)
 
 ## **List of Figures**
 
