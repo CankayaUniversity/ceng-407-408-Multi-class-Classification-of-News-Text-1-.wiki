@@ -187,7 +187,7 @@ We are a group of senior students in computer engineering department who are int
 
 **Actor:** Admin, Member
 
-** Precondition:** User must enter the website.
+**Precondition:** User must enter the website.
 
 **Basic Sequence:**
 
