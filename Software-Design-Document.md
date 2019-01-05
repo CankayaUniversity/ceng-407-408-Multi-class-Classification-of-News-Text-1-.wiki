@@ -245,7 +245,9 @@ Figure 3 shows that how the scenario generation works as an activity diagram. Wh
 
 **Basic Sequence:**
 1.Admin can delete model from the system by selecting the checkbox of the model row and apply the delete action.
+
 2.Admin can train the model by giving the method with parameters by clicking/selecting train model button from the model page. 
+
 3.Admin can browse existing model in the system by clicking/selecting model button from the menu.
 
 **Exception:** Database connection error can be occurred.
@@ -264,8 +266,11 @@ Figure 3 shows that how the scenario generation works as an activity diagram. Wh
 
 **Basic Sequence:** 
 1.Member or Admin can upload a new news text file by dragging/selecting/clicking select file from Classify page.
+
 2.Member or Admin can choose a model by selecting the models from dropdown box.
+
 3.Member or Admin can click/select Classify Document button and see the labels that are related with the document, used model and percentage. 
+
 4.Member or Admin can return the Classify Page by selecting/clicking the classify a new document.
 
 
