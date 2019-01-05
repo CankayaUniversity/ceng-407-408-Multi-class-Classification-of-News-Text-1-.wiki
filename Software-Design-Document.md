@@ -5,7 +5,7 @@ Can Koral ADALI, Bihter ÖZUÇAK, Miray PADIR and Kardelen YILDIRIM
 
 Department of Computer Engineering, Cankaya University
 
-14.12.2018, v0.2
+05.01.2019, v0.3
 ```
 
 ## **Table of Contents**
