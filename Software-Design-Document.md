@@ -10,64 +10,70 @@ Department of Computer Engineering, Cankaya University
 
 ## **Table of Contents**
 
+
 [1.  Introduction](#1-introduction)
-	[1.1. Purpose](#11-purpose)
-	[1.2. Scope of Project](#12-scope)
-	[1.3. Glossary](#13-glossary)
-	[1.4. Overview of the Document](#14-overview-of-the-document)
-	[1.5. Motivation](#15--motivation)
 
-2. ARCHITECTURAL DESIGN
+[1.1. Purpose](#11-purpose)
+
+[1.2. Scope of Project](#12-scope)
+
+[1.3. Glossary](#13-glossary)
+
+[1.4. Overview of the Document](#14-overview-of-the-document)
+
+[1.5. Motivation](#15--motivation)
+
+[2. ARCHITECTURAL DESIGN](#2-architectural-design)
     
-	2.1.  Design Approach (Scrum)
+[2.1.  Design Approach (Scrum)]()
 
-	2.1.1. Class Diagram
+[2.1.1. Class Diagram]()
 	
-	2.1.2. Database Diagram
+[2.1.2. Database Diagram]()
 		
-	2.1.3. Activity Diagram	
+[2.1.3. Activity Diagram]()	
 
-	2.2. Architecture Design of The Project
+[2.2. Architecture Design of The Project]()
 
-	2.2.1. User Management
+[2.2.1. User Management]()
 
-	2.2.2. Repo Management
+[2.2.2. Repo Management]()
 
-	2.2.3. Model Management
+[2.2.3. Model Management]()
 
-	2.2.4. Classify System
+[2.2.4. Classify System]()
 
-	2.3. Work Load Table
+[2.3. Work Load Table]()
 
-3.  USE CASE REALIZATIONS
+[3.  USE CASE REALIZATIONS]()
     
-	3.1. Description of the Figure 5
+[3.1. Description of the Figure 5]()
 
-	3.1.1. GUI Design
+[3.1.1. GUI Design]()
 
-	3.1.2. Database Design
+[3.1.2. Database Design]()
 
-4. WEB INTERFACE DESIGN
+[4. WEB INTERFACE DESIGN]()
 
-	4.1. Overview of Web Interface
+[4.1. Overview of Web Interface]()
 
-	4.1.1. Login
+[4.1.1. Login]()
 
-	4.1.2. Sign Up Page
+[4.1.2. Sign Up Page]()
 
-	4.1.3.  Manage Profile Page
+[4.1.3.  Manage Profile Page]()
 
-	4.1.4. Classify Page
+[4.1.4. Classify Page]()
 
-	4.1.5. Classify Result Page
+[4.1.5. Classify Result Page]()
 
-	4.1.6. My Document Page
+[4.1.6. My Document Page]()
 
-	4.1.7. Edit Member Page
+[4.1.7. Edit Member Page]()
 
-	4.1.8. Repo Management Page
+[4.1.8. Repo Management Page]()
 
-	4.1.9.  Model Management Page
+[4.1.9.  Model Management Page]()
 
 ## **List of Figures**
 
