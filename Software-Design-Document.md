@@ -181,6 +181,8 @@ Figure 1 displays classes used in this system. The repo class include files. The
 
 **Figure 3: Activity Diagram of the Project**
 
+Figure 3 shows that how the scenario generation works as an activity diagram. When the member or admin login to the system, it controls whether the users is a member of the system or not. If the user is a member or admin, system opens member’s or Admin’s interface with all buttons. Member or admin selects a button which he/she wants and then system generates functions related to these buttons. When he/she finished their request to the system, they can exit from the system.
+
 ### **2.2.  Architecture Design of The Project**
 
 #### **2.2.1. User Management**
