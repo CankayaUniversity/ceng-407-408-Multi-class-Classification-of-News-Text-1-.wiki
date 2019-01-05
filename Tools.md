@@ -29,7 +29,7 @@ Department of Computer Engineering, Çankaya University
 21. J. Read, L. Martino, and J. Hollmén, “Multi-label methods for prediction with sequential data,” Pattern Recognition, vol. 63, pp.45-55, 2017
 22. J. Read et al., “Scalable multi-output label prediction: From classifier chains to classifier trellises,” Pattern Recognition, vol. 48,no.6, pp. 2096-2109, 2015.
 23. Auria, L., & Moro, R. A. (2008). Support vector machines (SVM) as a technique for solvency analysis.
-24. WILDML,”Artificial Intelligence, Deep Learning, and NLP,”[Online]. Available: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/[Accessed 06 November 2018]
+24. WILDML,”Artificial Intelligence, Deep Learning, and NLP,”[Online]. Available: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/ [Accessed 06 November 2018]
 25. Towards Data Science,2018[Online].Available: https://towardsdatascience.com/multi-label-text-classification-with-scikit-learn-30714b7819c5 [Accessed 06 November 2018]
 26. Kaggle,2018,[Online].Available:https://www.kaggle.com/jhoward/nb-svm-strong-linear-baseline/data [Accessed 06 November 2018]
 27. Towards Data Science,2018[Online]. Available: https://towardsdatascience.com/learning-note-starspace-for-multi-label-text-classification-81de0e8fca53 [Accessed 06 November 2018].
