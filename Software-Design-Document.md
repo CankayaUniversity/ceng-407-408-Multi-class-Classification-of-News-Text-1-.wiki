@@ -167,6 +167,8 @@ We are a group of senior students in computer engineering department who are int
 
 **Figure 1: Class Diagram of the Project**
 
+Figure 1 displays classes used in this system. The repo class include files. These files can be deleted or added. The method class is for the training a model which can be done by selecting the percentages of the method and the parameters related to the method. Model class includes model deletion, train model, browse model and choose method functions. The document label class contains the result function. It shows the document with which model applied and labels of the document.
+
 #### **2.1.2. Database Diagram**
 
 [[https://github.com/cka-14/Tables-Figures/blob/master/sdd/database.png|alt=Database Diagram]]
