@@ -234,9 +234,10 @@ We are a group of senior students in computer engineering department who are int
 
 #### **2.2.3. Model Management**
 **Summary:** This system can be used by admin. Admin can delete, train and choose method , browse model.
+
 **Actor:** Admin
 
-**Precondition: **Admin must be logged into the system. 
+**Precondition:** Admin must be logged into the system. 
 
 **Basic Sequence:**
 1.Admin can delete model from the system by selecting the checkbox of the model row and apply the delete action.
