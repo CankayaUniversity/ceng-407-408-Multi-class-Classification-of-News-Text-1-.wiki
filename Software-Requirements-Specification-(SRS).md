@@ -10,66 +10,65 @@ Department of Computer Engineering, Cankaya University
 
 # Table of Contents
 
-1.  Introduction
+[1. Introduction](#1-introduction)
     
-	1.1. Purpose
+[1.1. Purpose](#11-purpose)
 
-	1.2. Scope of Project
+[1.2. Scope of Project](#12-scope-of-project)
 
-	1.3. Glossary
+[1.3. Glossary](#13-glossary)
 
-	1.4. Overview of the Document
+[1.4. Overview of the Document](#14-overview-of-the-document]
 
-2.  Overall Description
+[2. Overall Description](#2-overall-description)
     
-	2.1. Product Perspective 
+[2.1. Product Perspective](#21-product-perspective)
 
-	2.2. Development Methodology
+[2.2. Development Methodology](#22-development-methodology)
 
-	2.3. User Characteristics
+[2.3. User Characteristics](#23-user-characteristics)
 
-	2.3.1. Admin
+[2.3.1. Admin](#231-admin)
 
-	2.3.2. User
+[2.3.2. User](#232-user)
 
-3.  Requirements Specification
+[3. Requirements Specification](#3-requirements-specification)
     
+[3.1. External Interface Requirements](#31-external-interface-requirements)
 
-	3.1. External Interface Requirements
+[3.1.1. User Interfaces](#311-user-interface)
 
-	3.1.1. User Interfaces
+[3.1.2. Hardware Interfaces](#312-hardware-interfaces)
 
-	3.1.2. Hardware Interfaces
+[3.1.3. Software Interfaces](#313-software-interfaces)
 
-	3.1.3. Software Interfaces
+[3.1.4. Communications Interfaces](#314-communications-interfaces)
 
-	3.1.4. Communications Interfaces
+[3.2. Functional Requirements](#32-functional-requirements)
 
-	3.2. Functional Requirements
+[3.2.1. Login System Use Case](#321-login-system-use-case) 
 
-	3.2.1. Login System Use Case 
+[3.2.2. Manage Repo Use Case](#322-manage-repository-use-case) 
 
-	3.2.2. Manage Repo Use Case 
+[3.2.3. Manage Model Use Case](#323-manage-model-use-case) 
 
-	3.2.3. Manage Model Use Case 
+[3.2.4. Classify a Document Use Case](#324-classify-a-document-use-case)
 
-	3.2.4. Classify a Document Use Case
+[3.3. Performance Requirement](#33-performance-requirement] 
 
-	3.3. Performance Requirement 
+[3.4. Software System Attributes](#34-software-system-attributes)
 
-	3.4. Software System Attributes
+[3.4.1. Portability](#341-portability)
 
-	3.4.1. Portability
+[3.4.2. Performance](#342-performance)
 
-	3.4.2. Performance
+[3.4.3. Usability](#343-usability)
 
-	3.4.3. Usability
+[3.4.4. Adaptability](#344-adaptability)
 
-	3.4.4. Adaptability
+[3.4.5. Scalability](#345-scalability)
 
-	3.4.5. Scalability
-
-	3.5. Safety Requirement
+[3.5. Safety Requirement](#35-safety-requirement)
 
 # List of Figures
 
