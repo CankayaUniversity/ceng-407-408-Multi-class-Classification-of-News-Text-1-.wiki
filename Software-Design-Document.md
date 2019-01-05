@@ -11,15 +11,10 @@ Department of Computer Engineering, Cankaya University
 ## **Table of Contents**
 
 [1.  Introduction](#1-introduction)
-    
 	[1.1. Purpose](#11-purpose)
-
 	[1.2. Scope of Project](#12-scope)
-
 	[1.3. Glossary](#13-glossary)
-
 	[1.4. Overview of the Document](#14-overview-of-the-document)
-
 	[1.5. Motivation](#15--motivation)
 
 2. ARCHITECTURAL DESIGN
