@@ -127,11 +127,11 @@ Admin part is for using the repo and create a model by using methods (lda2vec, w
 
 2.3.1.4. Admin must have enough authority to manage model on the web interface.
 
-### 2.2.2. User
+### 2.2.2. Member
 
-2.3.2.1. User must have a news text that can be used by system.
+2.3.2.1. Member must have a news text that can be used by system.
 
-2.3.2.2. User must have knowledge about how to use the system.
+2.3.2.2. Member must have knowledge about how to use the system.
 
 # 3. Requirement Specification
 
@@ -163,15 +163,15 @@ There is no external communication interface requirement.
 
 **Use Case:**
 
--   Admin can login to the system with correct username and password.
+-   Admin or Member can login to the system with correct username and password.
     
--   If username or password is incorrect, admin can try to re-login to system.
+-   If username or password is incorrect, user can try to re-login to system.
     
--   If admin selects change password button, the system asks his/her email that is already attached to that admin account.
+-   If user selects change password button, the system asks his/her email that is already attached to that admin account.
     
 -   System should send an email to that mail address for reset/changing the password.
     
--   Admin can press logout button and logout from the system.
+-   User can press logout button and logout from the system.
 
 **Diagram:**
 
@@ -181,17 +181,17 @@ There is no external communication interface requirement.
 
 **Brief Description:**
 
-As shown in Figure 2, there are 3 functions that can be usable only by admin. Admin can login to the system, change his/her password and logout from the system.
+As shown in Figure 2, there are 3 functions that can be usable by both admin and member. User can login to the system, change his/her password and logout from the system.
 
 ### 3.2.2. Manage Repository Use Case
 
 ### Use Case:
 
--   Admin click the add repo button to he/she can upload new repository.
+-   Admin clicks the add repo button to he/she can upload new repository.
     
--   Admin click the delete repo button to he/she can remove old repository.
+-   Admin clicks the delete repo button to he/she can remove old repository.
     
--   Admin click the browse repo button to system admin can see all repository in the system.
+-   Admin clicks the browse repo button to system admin can see all repository in the system.
     
 -   If adding repository enrolled before system does not add new repo.
     
@@ -215,9 +215,9 @@ In Manage Repository Use Case diagram(Figure 3) shows the functions which can be
     
 -   In train model admin can also set parameters for model.
     
--   Admin click the browse model button to system, he/she can see compare old document. If the document is existing then give the result of label.
+-   Admin clicks the browse model button to system, he/she can see compare old document. If the document is existing then give the result of label.
     
--   Admin click on the delete model button to he/she can delete model.
+-   Admin clicks on the delete model button to he/she can delete model.
 
 **Diagram:**
 
@@ -230,16 +230,10 @@ In Manage Repository Use Case diagram(Figure 3) shows the functions which can be
 ### 3.2.4. Classify a Document Use Case
 
 **Use Cases:**
--   User/Admin click the Upload Text button and upload a document (.txt) from their computer.
+-   User clicks the Upload Text button and can upload a document (.txt) from their computer.
     
--   User/Admin see the two options and select a model.
+-   User can select a model.
     
--   If the user/admin select work2vec model, texts group together using work2vec.
-    
--   If the user/admin select lda2vec model, texts group together using lda2vec.
-    
--   The system group together the added document.
-
 **Diagram:** 
 
 [[https://github.com/cka-14/Tables-Figures/blob/master/Classify.png|alt=Classify A Document Use Case]]
