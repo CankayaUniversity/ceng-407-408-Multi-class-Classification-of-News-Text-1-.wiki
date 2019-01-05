@@ -2,11 +2,13 @@
 
 ## Multi-label Classification of News Text
 
+```
 Can Koral ADALI, Bihter ÖZUÇAK, Miray PADIR and Kardelen YILDIRIM
 
 Department of Computer Engineering, Cankaya University
 
-23.11.2018, v0.1
+05.01.2019, v0.2
+```
 
 # Table of Contents
 
@@ -18,7 +20,7 @@ Department of Computer Engineering, Cankaya University
 
 [1.3. Glossary](#13-glossary)
 
-[1.4. Overview of the Document](#14-overview-of-the-document]
+[1.4. Overview of the Document](#14-overview-of-the-document)
 
 [2. Overall Description](#2-overall-description)
     
@@ -54,7 +56,7 @@ Department of Computer Engineering, Cankaya University
 
 [3.2.4. Classify a Document Use Case](#324-classify-a-document-use-case)
 
-[3.3. Performance Requirement](#33-performance-requirement] 
+[3.3. Performance Requirement](#33-performance-requirement) 
 
 [3.4. Software System Attributes](#34-software-system-attributes)
 
