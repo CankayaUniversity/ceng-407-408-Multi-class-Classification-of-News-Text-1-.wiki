@@ -10,3 +10,5 @@
 * [Tools](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/wiki/Tools)
 
 [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/blob/master/Project%20Report.pdf)
+
+[407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/blob/master/407-Presentation.pptx)
