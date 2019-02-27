@@ -1,6 +1,6 @@
 # Project: Multiclass Classification of News Text
 
-Team:
+### Team
 
 * Can Koral ADALI
 * Bihter ÖZUÇAK
@@ -9,7 +9,9 @@ Team:
 
 ## CENG408 Spring 2019 Semester
 
+### Sprint 1 (Week 1-4)
 
+* 
 
 
 ## CENG407 Fall 2018 Semester
