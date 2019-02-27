@@ -1,6 +1,14 @@
-# Welcome to the Multiclass Classification of News Text Project page!
+# Project: Multiclass Classification of News Text
 
-**Contents of this wiki page**
+Team:
+* 
+
+## CENG408 Spring 2019 Semester
+
+
+
+
+## CENG407 Fall 2018 Semester
 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/wiki/Literature-Review)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/wiki/Software-Requirements-Specification-(SRS))
