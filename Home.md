@@ -33,3 +33,5 @@
 [408 Presentation](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/blob/backup/408-Presentation%20(1).pdf)
 
 [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/blob/backup/Project_Poster-2.pdf)
+
+[Video](https://github.com/CankayaUniversity/ceng-407-408-Multi-class-Classification-of-News-Text-1-/blob/backup/DemoVideo.webm)
